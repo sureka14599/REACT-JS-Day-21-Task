@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.task-card {
+  background: white;
+  margin: 15px auto;
+  padding: 20px;
+  width: 420px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.task-card h2 {
+  color: #1976d2;
+  margin-bottom: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 14px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d47a1;
+}
